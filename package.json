@@ -20,7 +20,7 @@
                 "default": "./dist/index.js"
             },
             "require": {
-                "types": "./dist/index.d.ts",
+                "types": "./dist/index.d.cts",
                 "default": "./dist/index.cjs"
             }
         }
@@ -31,7 +31,8 @@
     "scripts": {
         "dev": "tsup playground/index.ts --watch",
         "build": "tsup",
-        "watch": "node --watch dist/index.cjs"
+        "watch": "node --watch dist/index.cjs",
+        "test:dist": "node scripts/test-dist-exports.mjs"
     },
     "devDependencies": {
         "@types/node": "^24.3.0",

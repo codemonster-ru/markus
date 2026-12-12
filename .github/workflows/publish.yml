@@ -22,6 +22,7 @@ jobs:
                   npm cache clear --force
                   npm ci
                   npm run build
+                  npm run test:dist
                   npm audit signatures
             - name: Publish @codemonster-ru/markus
               shell: bash
